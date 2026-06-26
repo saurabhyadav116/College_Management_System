@@ -1,0 +1,681 @@
+/* ==========================
+   Reset CSS
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ==========================
+   Body
+========================== */
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* ==========================
+   Header
+========================== */
+
+header{
+    background:#003366;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* ==========================
+   Navigation
+========================== */
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#FFD700;
+}
+
+/* ==========================
+   Hero Section
+========================== */
+
+.hero{
+
+    height:100vh;
+
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                      url("images/college.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+}
+
+/* ==========================
+   Hero Content
+========================== */
+
+.hero-content h1{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+}
+
+.hero-content p{
+
+    font-size:24px;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:#ff9800;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:5px;
+
+    margin:10px;
+
+    font-size:18px;
+
+    transition:0.3s;
+
+}
+
+.btn:hover{
+
+    background:#e68900;
+
+}
+
+.btn2{
+
+    background:#28a745;
+
+}
+
+.btn2:hover{
+
+    background:#1f7a34;
+
+}
+/* ==========================
+   About Section
+========================== */
+
+.about{
+    padding:80px 100px;
+    text-align:center;
+    background:white;
+}
+
+.about h2{
+    font-size:40px;
+    color:#003366;
+    margin-bottom:25px;
+}
+
+.about p{
+    font-size:20px;
+    line-height:35px;
+    color:#555;
+    max-width:1000px;
+    margin:auto;
+}
+
+/* ==========================
+   Why Choose Us Section
+========================== */
+
+.features{
+
+    background:#f5f7fa;
+
+    padding:80px 60px;
+
+    text-align:center;
+
+}
+
+.features h2{
+
+    font-size:40px;
+
+    color:#003366;
+
+    margin-bottom:50px;
+
+}
+
+.feature-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    background:white;
+
+    width:320px;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0px 5px 20px rgba(0,0,0,0.15);
+
+    transition:0.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+.card h3{
+
+    color:#003366;
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    font-size:18px;
+
+    color:#666;
+
+    line-height:28px;
+
+}
+
+/* ==========================
+   Courses Section
+========================== */
+
+.courses{
+
+    padding:80px 60px;
+
+    background:white;
+
+    text-align:center;
+
+}
+
+.courses h2{
+
+    font-size:40px;
+
+    color:#003366;
+
+    margin-bottom:50px;
+
+}
+
+.course-box{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:30px;
+
+}
+
+.course-card{
+
+    width:320px;
+
+    background:#ffffff;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,0.15);
+
+    transition:0.4s;
+
+}
+
+.course-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0px 10px 25px rgba(0,0,0,0.25);
+
+}
+
+.course-card h3{
+
+    color:#003366;
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+.course-card p{
+
+    color:#666;
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+    line-height:28px;
+
+}
+
+.course-card a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#003366;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:5px;
+
+    transition:0.3s;
+
+}
+
+.course-card a:hover{
+
+    background:#ff9800;
+
+}
+
+<!-- Campus Gallery -->
+
+<section class="gallery">
+
+    <h2>Campus Gallery</h2>
+
+    <div class="gallery-box">
+
+        <img src="images/gallery1.jpg" alt="Campus">
+
+        <img src="images/gallery2.jpg" alt="Campus">
+
+        <img src="images/gallery3.jpg" alt="Campus">
+
+        <img src="images/gallery4.jpg" alt="Campus">
+
+        <img src="images/gallery5.jpg" alt="Campus">
+
+        <img src="images/gallery6.jpg" alt="Campus">
+
+    </div>
+
+</section>
+
+/* ==========================
+   Campus Gallery
+========================== */
+
+.gallery{
+
+    padding:80px 60px;
+
+    background:#f5f5f5;
+
+    text-align:center;
+
+}
+
+.gallery h2{
+
+    font-size:40px;
+
+    color:#003366;
+
+    margin-bottom:50px;
+
+}
+
+.gallery-box{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.gallery-box img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+
+    transition:.4s;
+
+}
+
+.gallery-box img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================
+   Faculty Section
+========================== */
+
+.faculty{
+    padding:80px 60px;
+    background:#ffffff;
+    text-align:center;
+}
+
+.faculty h2{
+    font-size:40px;
+    color:#003366;
+    margin-bottom:50px;
+}
+
+.faculty-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.faculty-card{
+    width:260px;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0px 5px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.faculty-card:hover{
+    transform:translateY(-10px);
+}
+
+.faculty-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.faculty-card h3{
+    margin-top:20px;
+    color:#003366;
+}
+
+.faculty-card p{
+    margin:15px 0 25px;
+    color:#666;
+}
+
+/* ==========================
+   Contact Section
+========================== */
+
+.contact{
+
+    padding:80px 60px;
+
+    background:#f5f7fa;
+
+}
+
+.contact h2{
+
+    text-align:center;
+
+    font-size:40px;
+
+    color:#003366;
+
+    margin-bottom:50px;
+
+}
+
+.contact-box{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+}
+
+.contact-info{
+
+    width:45%;
+
+}
+
+.contact-info h3{
+
+    font-size:30px;
+
+    color:#003366;
+
+    margin-bottom:20px;
+
+}
+
+.contact-info p{
+
+    font-size:20px;
+
+    margin:15px 0;
+
+}
+
+.contact-form{
+
+    width:45%;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+}
+
+.contact-form textarea{
+
+    height:150px;
+
+    resize:none;
+
+}
+
+.contact-form button{
+
+    background:#003366;
+
+    color:white;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.contact-form button:hover{
+
+    background:#ff9800;
+
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer{
+
+    background:#002147;
+
+    color:white;
+
+    text-align:center;
+
+    padding:50px 20px;
+
+}
+
+.footer-content h2{
+
+    font-size:35px;
+
+    margin-bottom:15px;
+
+}
+
+.footer-content p{
+
+    font-size:18px;
+
+    margin:10px 0;
+
+}
+
+.social{
+
+    margin:25px 0;
+
+}
+
+.social a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:0 15px;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.social a:hover{
+
+    color:#ff9800;
+
+}
+
+footer hr{
+
+    margin:25px auto;
+
+    width:80%;
+
+    border:1px solid rgba(255,255,255,.2);
+
+}
